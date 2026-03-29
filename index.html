@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A* Algorithm | Educational Website |-Vivek Jain</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">A* Algorithm</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#working">Working</a></li>
+        <li><a href="#formula">Formula</a></li>
+        <li><a href="#applications">Applications</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>A* Algorithm</h1>
+      <p>
+        A* (A-Star) is one of the most efficient and popular pathfinding algorithms
+        used in artificial intelligence, robotics, games, and navigation systems.
+      </p>
+      <a href="#about" class="btn">Explore Topic</a>
+    </div>
+    <div class="hero-image">
+      <img src="images\Astar_algoritm.jpg" alt="A* Algorithm Banner">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>What is A* Algorithm?</h2>
+    <p>
+      A* Algorithm is a graph traversal and pathfinding algorithm that finds the shortest
+      path between a start node and a target node. It combines the advantages of Uniform Cost Search
+      and Greedy Best-First Search by using both the path cost and a heuristic estimate.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Efficient</h3>
+        <p>It explores fewer nodes compared to many other algorithms.</p>
+      </div>
+      <div class="card">
+        <h3>Optimal</h3>
+        <p>If the heuristic is admissible, A* guarantees the shortest path.</p>
+      </div>
+      <div class="card">
+        <h3>Widely Used</h3>
+        <p>Used in maps, games, robotics, and AI problem solving.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Working Section -->
+  <section id="working" class="section dark-section">
+    <h2>How A* Algorithm Works</h2>
+    <div class="two-column">
+      <div>
+        <p>
+          A* selects the node with the lowest total estimated cost first.
+          It uses:
+        </p>
+        <ul>
+          <li><strong>g(n)</strong> = actual cost from start to current node</li>
+          <li><strong>h(n)</strong> = estimated cost from current node to goal</li>
+          <li><strong>f(n)</strong> = g(n) + h(n)</li>
+        </ul>
+        <p>
+          The algorithm keeps checking the most promising node until it reaches the goal.
+        </p>
+      </div>
+      <div>
+        <img src="images/flowchart.png" alt="A* Grid Example">
+      </div>
+    </div>
+  </section>
+
+  <!-- Formula Section -->
+  <section id="formula" class="section">
+    <h2>Main Formula</h2>
+    <div class="formula-box">
+      <h3>f(n) = g(n) + h(n)</h3>
+      <p><strong>f(n):</strong> Total estimated cost</p>
+      <p><strong>g(n):</strong> Cost from start node to current node</p>
+      <p><strong>h(n):</strong> Heuristic cost from current node to goal</p>
+    </div>
+  </section>
+
+  <!-- Example Section -->
+  <section class="section">
+    <h2>Step-by-Step Working</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Step 1</h3>
+        <p>Start from the initial node and place it in the open list.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Step 2</h3>
+        <p>Select the node with the lowest f(n) value.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Step 3</h3>
+        <p>Move it to the closed list and check its neighbors.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Step 4</h3>
+        <p>Update g(n), h(n), and f(n) for neighboring nodes.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Step 5</h3>
+        <p>Repeat until the goal node is reached.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison Section -->
+  <section class="section dark-section">
+    <h2>A* vs Other Algorithms</h2>
+    <div class="comparison-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Algorithm</th>
+            <th>Shortest Path</th>
+            <th>Uses Heuristic</th>
+            <th>Speed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>A*</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Fast</td>
+          </tr>
+          <tr>
+            <td>Dijkstra</td>
+            <td>Yes</td>
+            <td>No</td>
+            <td>Slower</td>
+          </tr>
+          <tr>
+            <td>BFS</td>
+            <td>Only in unweighted graphs</td>
+            <td>No</td>
+            <td>Simple</td>
+          </tr>
+          <tr>
+            <td>Greedy Best First Search</td>
+            <td>No guarantee</td>
+            <td>Yes</td>
+            <td>Very Fast</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Applications -->
+  <section id="applications" class="section">
+    <h2>Applications of A*</h2>
+    <div>
+        <img src="images/application.png" alt="A* Grid Example">
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>Game Development</h3>
+        <p>Used for character movement and intelligent pathfinding.</p>
+      </div>
+      <div class="card">
+        <h3>Navigation Systems</h3>
+        <p>Helps in finding shortest routes in maps and GPS systems.</p>
+      </div>
+      <div class="card">
+        <h3>Robotics</h3>
+        <p>Used by robots to avoid obstacles and reach targets efficiently.</p>
+      </div>
+      <div class="card">
+        <h3>AI Search Problems</h3>
+        <p>Applied in solving many optimization and search tasks.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Media Section -->
+  <section id="media" class="section dark-section">
+    <h2>Images and Video Explanation</h2>
+    <div class="media-grid">
+      <div class="media-box">
+        <img src="images/node.png" alt="Pathfinding Diagram">
+      </div>
+      <div class="media-box">
+        <img src="images/comrassion.png"" alt="Comparison Diagram">
+      </div>
+    </div>
+  </section>
+  
+  <!-- FAQ Section -->
+  <section id="faq" class="section">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <button class="faq-question">Why is A* called an informed search algorithm?</button>
+      <div class="faq-answer">
+        <p>Because it uses heuristic information to guide the search toward the goal.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Does A* always give the shortest path?</button>
+      <div class="faq-answer">
+        <p>Yes, if the heuristic used is admissible and consistent.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Where is A* used in real life?</button>
+      <div class="faq-answer">
+        <p>It is used in games, robotics, route planning, and AI systems.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Post Lab Project on A* Algorithm in Animation & Multimedia.</p>
+    <p>Designed by Vivek Jain</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
